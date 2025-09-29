@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    tools:context=".activity.AddTripActivity"
+    android:background="@color/white">
+
+    <TextView
+        android:id="@+id/tv_trip_driver_name"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Driver: [Nama Driver]"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="@color/purple_700"
+        android:layout_marginBottom="16dp"/>
+
+    <EditText
+        android:id="@+id/et_trip_tujuan"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Tujuan Perjalanan (Ex: SCBD, Bandara)"
+        android:inputType="text"
+        android:padding="12dp"
+        android:layout_marginBottom="24dp"
+        android:background="@drawable/rounded_edittext_bg"
+        android:textColorHint="@color/purple_500"
+        android:textColor="@color/black"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Beri Rating Driver (1-5 Bintang):"
+        android:textSize="16sp"
+        android:textColor="@color/purple_700"
+        android:layout_marginBottom="8dp"/>
+
+    <RatingBar
+        android:id="@+id/rating_bar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:numStars="5"
+        android:stepSize="1.0"
+        android:rating="0"
+        android:progressTint="@color/purple_500"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginBottom="30dp"/>
+
+    <Button
+        android:id="@+id/btn_submit_rating"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Submit Riwayat &amp; Rating"
+        android:backgroundTint="@color/purple_500"
+        android:padding="12dp"
+        android:textColor="@color/white"
+        android:textSize="18sp"/>
+
+</LinearLayout>
